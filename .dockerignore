@@ -1,0 +1,5 @@
+.venv
+.sf
+__pycache__
+*.pdf
+docs

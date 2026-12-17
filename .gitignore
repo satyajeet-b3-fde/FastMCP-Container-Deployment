@@ -1,0 +1,36 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Secrets / local config
+.env
+.env.*
+.sf/
+
+# Generated documents (not committed)
+*.pdf
+*.ppt
+*.pptx
+
+# Screenshot / log inputs for the generated guides
+# (they contain subscription IDs, tenant names and account emails)
+docs/screenshots/
+docs/terminal/
+docs/logs/
+docs/shots_*.json
+
+# Node (deck builder dependencies)
+node_modules/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Not published
+docs/
+*.txt
+!requirements.txt
